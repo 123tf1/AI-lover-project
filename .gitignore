@@ -1,0 +1,20 @@
+# 保护密钥 —— 永不提交
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Claude Code 本地权限配置(个人开发环境,不随项目提交)
+.claude/
+
+# Streamlit
+.streamlit/
+
+# 数据库
+*.db
+*.sqlite
+
+# 会话数据(含对话内容,可能隐私)
+sessions/
